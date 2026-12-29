@@ -25,7 +25,8 @@ import {
   Infinity,
   Sun,
   Moon,
-  Orbit
+  Orbit,
+  Clock
 } from 'lucide-react'
 
 interface HeroPower {

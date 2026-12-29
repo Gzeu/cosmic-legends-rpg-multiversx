@@ -28,7 +28,7 @@
     "react-dom": "^18.2.0",
     "typescript": "^5.0.0",
     "@multiversx/sdk-core": "^12.18.0",
-    "@multiversx/sdk-dapp": "^2.24.0",
+    "@multiversx/sdk-dapp": "2.24.0",
     "@multiversx/sdk-network-providers": "^2.4.0",
     "@multiversx/sdk-wallet": "^4.0.0",
     "@google/generative-ai": "^0.17.0",
