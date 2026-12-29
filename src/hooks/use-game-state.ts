@@ -75,7 +75,7 @@ interface Notification {
 }
 
 // Zustand Store
-export const useGameStore = create<GameState>()()
+export const useGameStore = create<GameState>()(
   persist(
     (set, get) => ({
       // Initial State

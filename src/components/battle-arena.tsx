@@ -23,7 +23,8 @@ import {
   Volume2,
   VolumeX,
   Maximize,
-  Info
+  Info,
+  Coins
 } from 'lucide-react'
 
 // Battle types

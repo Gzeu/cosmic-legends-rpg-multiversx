@@ -780,6 +780,7 @@ export function HeroCards() {
                   Close
                 </button>
               </div>
+              </motion.div>
             </motion.div>
           )}
         </AnimatePresence>
