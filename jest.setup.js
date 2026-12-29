@@ -25,7 +25,7 @@ jest.mock('@multiversx/sdk-dapp', () => ({
   NotificationModal: () => null,
   SignTransactionsModal: () => null,
   TransactionsToastList: () => null
-}))
+}), { virtual: true })
 
 // Mock environment variables
 process.env.NODE_ENV = 'test'
