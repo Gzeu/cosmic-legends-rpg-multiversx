@@ -8,7 +8,7 @@ on:
 
 jobs:
   lint-and-test:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     
     strategy:
       matrix:
@@ -42,7 +42,7 @@ jobs:
         NEXT_TELEMETRY_DISABLED: 1
 
   contracts-test:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     
     steps:
     - name: Checkout repository
@@ -79,7 +79,7 @@ jobs:
 
   deploy:
     needs: [lint-and-test, contracts-test]
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     if: github.ref == 'refs/heads/main' && github.event_name == 'push'
     
     steps:
